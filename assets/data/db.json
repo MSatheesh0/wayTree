@@ -1,0 +1,61 @@
+{
+  "users": [
+    {
+      "id": "user_001",
+      "email": "demo@waytree.com",
+      "password": "demo123",
+      "fullName": "Alex Johnson",
+      "mobile": "+1234567890",
+      "gender": "Male",
+      "profilePhoto": null,
+      "profession": "Founder",
+      "company": "TechVenture AI",
+      "role": "CEO",
+      "city": "San Francisco, CA",
+      "bio": "Building the future of AI-powered networking. Previously scaled 2 startups to acquisition.",
+      "tags": ["AI", "SaaS", "Fundraising", "Startups"] 
+    }
+  ],
+  "goals": [
+    {
+      "id": "goal_001",
+      "userId": "user_001",
+      "title": "Raising Pre-Seed for AI SaaS",
+      "description": "Looking to connect with angel investors and early-stage VCs interested in AI/ML SaaS products. Target: $500K-$1M.",
+      "tags": [
+        "Fundraising",
+        "Pre-Seed",
+        "AI",
+        "SaaS"
+      ],
+      "status": "active",
+      "progress": 35
+    }
+  ],
+  "connections": [
+    {
+      "id": "conn_001",
+      "userId": "user_001",
+      "name": "Sarah Chen",
+      "role": "investor",
+      "company": "Chen Ventures",
+      "type": "innerCircle",
+      "sharedInterests": [
+        "AI/ML",
+        "SaaS"
+      ]
+    },
+    {
+      "id": "conn_002",
+      "userId": "user_001",
+      "name": "Michael Rodriguez",
+      "role": "founder",
+      "company": "DataFlow AI",
+      "type": "innerCircle",
+      "sharedInterests": [
+        "AI/ML",
+        "B2B"
+      ]
+    }
+  ]
+}
